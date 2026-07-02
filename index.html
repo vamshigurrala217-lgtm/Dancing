@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dancing</title>
+<style>
+    #Dance{ 
+        background-color: cadetblue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 850px;
+    }
+    button{
+        width: 120px;
+        height: 50px;
+        border-radius: 8px;
+        margin: 10px;
+        cursor: pointer;
+    }
+    #Bharathanatyam{
+        background-color: rgb(227, 56, 56);
+    }
+    #kathakali{
+        background-color:rgb(77, 105, 77)
+    }
+    #french{
+        background-color:rgb(201, 86, 212);
+    }
+    #dancing_image{
+        width: 420px;
+        height: 420px;
+        align-items: center;
+        border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+    <div id="Dance">
+        <img id="dancing_image" src="https://gifdb.com/images/high/native-american-outdoor-dance-3ierupic6fe0dvvk.gif"/>
+        <div>
+            <button id="Bharathanatyam">Bharathanatyam</button>
+            <button id="kathakali">Kathakali</button>
+            <button id="french">French</button>
+        </div>
+    </div>
+    <script>
+        const dancingImage = document.getElementById('dancing_image')
+
+        document.getElementById('Bharathanatyam').addEventListener('click', showBharathanatyam)
+        document.getElementById('kathakali').addEventListener('click', showKathakali)
+        document.getElementById('french').addEventListener('click', showFrench)
+
+        function showBharathanatyam(){
+            dancingImage.src="https://media.tenor.com/pRTCjpf7UC4AAAAM/bharatanatyam-lo-nenu-state-ni-represent-chesanu-bharatanatyam.gif"
+            console.log('Bharathanatyam')
+        }
+        function showKathakali(){
+            dancingImage.src="https://i.makeagif.com/media/10-09-2017/eFjGfV.gif"
+            console.log('kathakali')
+        }
+        function showFrench(){
+            dancingImage.src="https://gifdb.com/images/thumbnail/classic-tap-dance-celebration-dance-er91vgtps0y7yimh.gif"
+            console.log('french')
+        }
+    </script>
+</body>
+</html>
